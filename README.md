@@ -1,28 +1,47 @@
 # Eduardo Ríos
 
-Software engineer and QA analyst in Quito, Ecuador.
+### I build software and make sure it works.
 
-I've built mobile apps, changed live client platforms, and now test software before it ships. I work remotely as a QA analyst for a company in New Zealand.
+I'm a software engineer and QA analyst in Quito, Ecuador, working remotely with a company in New Zealand. Having written the code helps me test it well: I check changes against requirements, find exactly how a problem happens, and explain it clearly.
 
-**Open to remote QA and software engineering roles, in English or Spanish.**
-[Message me on LinkedIn](https://www.linkedin.com/in/eduardo-rios-94100a201)
+**Open to remote QA and software engineering roles, in English or Spanish.** [Message me on LinkedIn](https://www.linkedin.com/in/eduardo-rios-94100a201)
 
-## Projects
+## Featured work
 
-**[Jira Priority Dashboard](https://github.com/EduardRios/jira-priority-dashboard)**<br>
-Puts your open Jira tickets in one list, ordered by what needs attention first. I built it for my team at work.<br>
-JavaScript, Chrome extension, Jira API
+<a href="https://github.com/EduardRios/jira-priority-dashboard"><img src="images/jira.png" alt="Jira Priority Dashboard listing sample tickets by priority"></a>
 
-**[Podcast Summarizer](https://github.com/EduardRios/podcast-summarizer)**<br>
-Turns long podcasts into written explanations of their main topics, with AI models that run locally. In progress.<br>
-Python, FastAPI, React, pytest
+**[Jira Priority Dashboard](https://github.com/EduardRios/jira-priority-dashboard)** answers "what should I work on next?" in one click. I built it to help my team at work organize their tickets.<br>
+<sub>JavaScript, Chrome extension, Jira API</sub>
 
-**[Reading Extension](https://github.com/EduardRios/reading-extension)**<br>
-Reads selected text aloud from any web page and highlights each word as it's spoken.<br>
-JavaScript, Chrome extension, accessibility
+<br>
+
+<a href="https://github.com/EduardRios/podcast-summarizer"><img src="images/podcast.png" alt="Podcast Summarizer processing an episode, then showing its topics and explanation"></a>
+
+**[Podcast Summarizer](https://github.com/EduardRios/podcast-summarizer)** turns long episodes into written explanations, with AI models that run on your own computer. In progress.<br>
+<sub>Python, FastAPI, React, Whisper, pytest</sub>
+
+<br>
+
+<a href="https://github.com/EduardRios/reading-extension"><img src="images/reading.png" alt="Reading Extension highlighting the spoken word on a page, next to its controls"></a>
+
+**[Reading Extension](https://github.com/EduardRios/reading-extension)** reads any web page aloud and highlights each word as it's spoken.<br>
+<sub>JavaScript, Chrome extension, accessibility</sub>
+
+## More projects
+
+- **[Vacation Center App](https://github.com/EduardRios/vacation-center-app):** my thesis, an Android app for managing classes and enrollments. Kotlin and Firebase.
+- **[Flappy Bird Powers](https://github.com/EduardRios/FlappyBirdPowers):** a mobile game with random power-ups. React Native.
+
+## My path
+
+| 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|
+| Mobile apps | Software consulting | Client platforms | Quality assurance |
 
 ## Skills
 
-**Testing:** functional, API and cross-browser testing, test case design, Playwright, Selenium<br>
-**Development:** JavaScript, TypeScript, React, React Native, Python, Kotlin, Java<br>
-**Tools:** Jira, Git, Firebase, MySQL
+| Testing | Development | Tools |
+|---|---|---|
+| Functional, API and cross-browser testing | JavaScript, TypeScript, React | Jira, Git |
+| Test case design | React Native, Kotlin, Java | Firebase, MySQL |
+| Playwright, Selenium | Python, FastAPI | Chrome extensions |
